@@ -45,7 +45,7 @@ f((x, y), Stop) = (x, y)
 #### Strategy to determine the target
 
 ****Role switch****
-![5c804a1d528939f36852d08bcf0498e](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/81947937/0a74b045-7479-495d-9efb-8e81149366d8)
+![276547255-0a74b045-7479-495d-9efb-8e81149366d8](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/32accdcc-6ccd-4f71-abc0-aae2c8ead58d)
 
 While setting both agents to an offensive mode can enhance food consumption efficiency, it yields poor results when facing 'very greedy' enemies. This is because entirely giving up defense gives opponents the opportunity to eat and transport all the food to their region at once.
 
@@ -57,8 +57,7 @@ Therefore, our strategy is let the agents choose to be a attacker or a defender 
 
 If the agents have entered the opponents' region, it will be set to 'attack' mode.
 
-
-![f44299775126331378a40be0c4b7636](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/81947937/a3f911b0-834d-4f79-b843-b9f336230629)
+![276390569-a3f911b0-834d-4f79-b843-b9f336230629](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/53a8dbf8-8f56-4fa9-9cb4-b1b56a326b98)
 
 Basically, the attacker will perform 2 main actions: Search food to eat and escape when detecting an opponent's ghost.
 
@@ -72,7 +71,7 @@ If both agents are simultaneously set as attackers, in order to prevent both age
 
 If the agents return to our region and detect the presence of invader, it will be set to 'defender' mode.
 
-![11a7b432ca885c65126315e4342acf9](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/81947937/28e9e11d-0d23-4611-a193-83d934f16d55)
+![276390771-28e9e11d-0d23-4611-a193-83d934f16d55](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/6d227eb5-028d-4826-9f51-02086ec1f31a)
 
 The method for detecting the presence of invaders involves comparing the quantity of food between the current and previous rounds. If the defender detects any food disappearance, it will commence patrolling towards the food's location. If the defender does not detect any invaders, the defender will transition to 'Attack' mode.
 
