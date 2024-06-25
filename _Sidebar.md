@@ -3,7 +3,7 @@
 
     2.1 [A* Search Algorithm](AI-Method-1)
 
-    2.2 [Q-learning](Q-Learning)
+    2.2 [Q-learning](AI-Method-2)
 
     2.3 [Monte Carlo Tree Search](AI-Method-3)
 3. [Evolution and Experiments](Evolution)
