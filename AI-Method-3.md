@@ -19,7 +19,8 @@ MCTS offers a good balance between exploration of unvisited game states and expl
 ### Application  
 The MCTS has a structured form consisting of four major steps: Selection, Expansion, Simulation, and Backpropagation. Each node in the tree represents a game state, and it keeps track of the number of visits and total reward. The game state contains pacmans’ position, ghosts' positions, remaining foods, and any other essential information. I defined functions to extract the possible actions from a given state, which was essential for the MCTS operation.
 
-![image](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/80581542/eb798562-23f0-4efb-84ef-695bdb6b269d)
+![276705023-eb798562-23f0-4efb-84ef-695bdb6b269d](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/35303772-82d7-42f2-aa7b-2528aba8ff1f)
+
 
 After expanding a node, a simulation or rollout is performed to estimate the value of the node. This is a play until a terminal state (game over or completing the level). The simulate function achieves this by choosing random legal actions until the end. The simulation policy is to choose a random legal action until the game ends. This is a simple and unbiased way of estimating the value of a new node.
 
@@ -34,7 +35,8 @@ The MCTS will run for a set number of iterations (or until a computational budge
 [Back to top](#table-of-contents)
 
 ### Trade-offs  
-![image](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/80581542/68455a69-fcaa-4098-a2f6-6ac372712a31)
+![276712131-68455a69-fcaa-4098-a2f6-6ac372712a31](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/87ad962d-ffdf-463f-b36f-1b443114b098)
+
 
 #### *Advantages*  
 MCTS offers several benefits for the Pacman game:
