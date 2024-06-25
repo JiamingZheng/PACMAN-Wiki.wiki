@@ -58,7 +58,7 @@ $$New Q(s,a)={Q(s,a)+α[R(s, a)+γmaxQ'(s',a')−Q(s,a)]}$$
 
 Where Q(s,a) is the current Q-value, α is the learning rate, R(s, a) is the reward for taking an action in state s, γ is the discount rate, and maxQ'(s',a') is the maximum expected future reward.
 
-![Before Trained](https://github.com/COMP90054-2023s2/a3-2-5-years-training/assets/81889878/b011a5cb-431c-4603-bb2c-c47600645c38)
+![276520738-b011a5cb-431c-4603-bb2c-c47600645c38 (1)](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/7112596c-2718-4fc9-a430-5166fe38bbcc)
 
 _GIF of the agent before and after training_
 
