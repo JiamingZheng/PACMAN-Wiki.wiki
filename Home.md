@@ -16,7 +16,7 @@ This Wiki demonstrates 3 different A.I. techniques implemented for COMP90054 Ass
 
 # Pacman Game Youtube Demonstration
 
-[![IMAGE ALT TEXT HERE]![276640613-5eafb075-568f-4a1f-8968-e574b8166fee](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/b083bb5d-5f25-4545-8b09-0379ee32a4d6)(https://youtu.be/rORIlzUk3Qg)
+[![IMAGE ALT TEXT HERE](https://github.com/JiamingZheng/PACMAN-Wiki/assets/81947937/f36d578b-da24-405f-83fb-280ef1a009b0)](https://youtu.be/rORIlzUk3Qg)
 
 
 
